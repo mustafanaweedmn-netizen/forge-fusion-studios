@@ -233,6 +233,9 @@ const Nav=({page,go})=>{
 const Footer=({go})=>(
   <footer style={{background:'#1a0a2e',padding:'80px 24px 40px',borderTop:'3px solid #ED1E79'}}>
     <div style={{maxWidth:1200,margin:'0 auto'}}>
+      <div style={{textAlign:'center',paddingBottom:40,marginBottom:48,borderBottom:'1px solid rgba(255,255,255,.1)'}}>
+        <p style={{color:'rgba(255,255,255,.75)',fontSize:15,lineHeight:1.8,margin:0}}>Looking for games or apps? Our sister company, <a href="https://forgefusionsoftware.com" target="_blank" rel="noopener noreferrer" style={{color:'#ED1E79',fontWeight:700}}>Forge Fusion Software</a>, builds that.</p>
+      </div>
       <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(180px,1fr))',gap:48,marginBottom:56}}>
         <div>
           <LogoWhite h={44}/>
@@ -253,7 +256,7 @@ const Footer=({go})=>(
         <div>
           <h4 style={{color:'rgba(255,255,255,.4)',fontSize:10,letterSpacing:'3px',fontWeight:600,textTransform:'uppercase',marginBottom:16}}>Contact</h4>
           <div style={{color:'rgba(255,255,255,.75)',fontSize:13,lineHeight:2.1}}>
-            <div>forgefusionstudios@gmail.com</div><div>+92 339 4042407</div><div>forgefusionstudios.com</div>
+            <div>info@forgefusionstudios.com</div><div>+92 339 4042407</div><div>forgefusionstudios.com</div>
             <div style={{marginTop:4,color:'rgba(255,255,255,.45)'}}>Lahore, Pakistan — working globally</div>
           </div>
           <button onClick={()=>window.open('https://calendly.com/forgefusionstudios/15min','_blank')} style={{marginTop:20,background:'#ED1E79',color:'#fff',padding:'10px 20px',borderRadius:50,border:'none',cursor:'pointer',fontSize:12,fontWeight:600}}>Book Strategy Call</button>
@@ -978,6 +981,16 @@ const AboutPage=({go})=>{
           </FU>
         </div>
       </section>
+      <section style={{padding:'64px 24px',background:SF}}>
+        <FU>
+          <div style={{maxWidth:820,margin:'0 auto',background:'#fff',borderRadius:24,padding:'40px',textAlign:'center',border:`1px solid ${PK}20`}}>
+            <div style={{fontSize:11,letterSpacing:'3px',fontWeight:700,color:PK,textTransform:'uppercase',marginBottom:12}}>Our Sister Company</div>
+            <h3 style={{fontSize:24,fontWeight:800,color:DK,marginBottom:12}}>Forge Fusion Software</h3>
+            <p style={{fontSize:15,color:MD,lineHeight:1.8,marginBottom:24}}>Our sister company is a games and apps studio. It builds games and software under the same founder-led creative vision.</p>
+            <a href="https://forgefusionsoftware.com" target="_blank" rel="noopener noreferrer" style={{display:'inline-block',background:GR,color:'#fff',padding:'13px 30px',borderRadius:50,fontSize:14,fontWeight:700}}>Visit forgefusionsoftware.com ↗</a>
+          </div>
+        </FU>
+      </section>
       <section style={{padding:'80px 24px',background:GR,textAlign:'center'}}>
         <FU>
           <h2 style={{fontSize:'clamp(26px,4vw,44px)',color:'#fff',fontWeight:900,marginBottom:16}}>Let's forge your growth system.</h2>
@@ -1161,13 +1174,13 @@ const ContactPage=()=>{
   const handleSubmit=()=>{
     if(!form.name||!form.email)return alert('Please enter your name and email.');
     const body=encodeURIComponent(`Name: ${form.name}\nCompany: ${form.company}\nEmail: ${form.email}\nPhone: ${form.phone}\nBusiness: ${form.business}\nChallenge: ${form.challenge}\nBudget: ${form.budget}`);
-    window.location.href=`mailto:forgefusionstudios@gmail.com?subject=New Enquiry from ${encodeURIComponent(form.name)}&body=${body}`;
+    window.location.href=`mailto:info@forgefusionstudios.com?subject=New Enquiry from ${encodeURIComponent(form.name)}&body=${body}`;
     setSent(true);
   };
   const inp={width:'100%',padding:'13px 16px',borderRadius:10,border:'1.5px solid rgba(102,45,145,.18)',fontSize:14,color:DK,background:'#fff',outline:'none',transition:'border-color .2s'};
   const lbl={fontSize:11,fontWeight:600,color:MD,letterSpacing:'.8px',marginBottom:7,display:'block',textTransform:'uppercase'};
   const contactItems=[
-    {ic:'envelope',l:'Email',           v:'forgefusionstudios@gmail.com'},
+    {ic:'envelope',l:'Email',           v:'info@forgefusionstudios.com', href:'mailto:info@forgefusionstudios.com'},
     {ic:'phone2',  l:'Phone / WhatsApp',v:'+92 339 4042407',href:'https://wa.me/923394042407'},
     {ic:'website', l:'Website',         v:'forgefusionstudios.com'},
     {ic:'pin',     l:'Location',        v:'Lahore, Pakistan — working with clients globally'},
